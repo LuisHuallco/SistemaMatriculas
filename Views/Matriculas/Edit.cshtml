@@ -1,0 +1,97 @@
+```cshtml
+@model SistemaMatriculas.Models.Matricula
+
+@{
+    ViewData["Title"] = "Editar Matrícula";
+}
+
+<div class="form-container">
+
+    <div class="form-header">
+        <h1>Editar Matrícula</h1>
+        <p>Modifique la información de la matrícula.</p>
+    </div>
+
+    <hr />
+
+    <div class="row">
+        <div class="col-md-6">
+
+            <form asp-action="Edit">
+
+                <div asp-validation-summary="ModelOnly" class="text-danger"></div>
+
+                <input type="hidden" asp-for="IdMatricula" />
+
+                <!-- ESTADO -->
+                <div class="form-group mb-3">
+
+                    <label asp-for="Estado" class="control-label"></label>
+
+                    <input asp-for="Estado"
+                           class="form-control"
+                           placeholder="Ingrese el estado" />
+
+                    <span asp-validation-for="Estado" class="text-danger"></span>
+
+                </div>
+
+                <!-- ESTUDIANTE -->
+                <div class="form-group mb-3">
+
+                    <label class="control-label">
+                        Estudiante
+                    </label>
+
+                    <select asp-for="IdEstudiante"
+                            class="form-control"
+                            asp-items="ViewBag.IdEstudiante">
+                    </select>
+
+                    <span asp-validation-for="IdEstudiante" class="text-danger"></span>
+
+                </div>
+
+                <!-- CURSO -->
+                <div class="form-group mb-4">
+
+                    <label class="control-label">
+                        Curso
+                    </label>
+
+                    <select asp-for="IdCurso"
+                            class="form-control"
+                            asp-items="ViewBag.IdCurso">
+                    </select>
+
+                    <span asp-validation-for="IdCurso" class="text-danger"></span>
+
+                </div>
+
+                <!-- BOTONES -->
+                <div class="d-flex gap-2">
+
+                    <input type="submit"
+                           value="Guardar Cambios"
+                           class="btn btn-primary" />
+
+                    <a asp-action="Index"
+                       class="btn btn-secondary">
+                        Volver
+                    </a>
+
+                </div>
+
+            </form>
+
+        </div>
+    </div>
+
+</div>
+
+@section Scripts {
+    @{
+        await Html.RenderPartialAsync("_ValidationScriptsPartial");
+    }
+}
+```

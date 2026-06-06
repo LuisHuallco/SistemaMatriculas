@@ -1,0 +1,103 @@
+@model IEnumerable<SistemaMatriculas.Models.Matricula>
+
+@{
+    ViewData["Title"] = "Matrículas";
+}
+
+<div class="page-header">
+
+    <div>
+        <h1>Matrículas</h1>
+        <p class="text-muted">
+            Listado de matrículas registradas en el sistema.
+        </p>
+    </div>
+
+    <a asp-action="Create" class="btn btn-primary">
+        + Nueva Matrícula
+    </a>
+
+</div>
+
+<div class="table-responsive">
+
+    <table class="table align-middle">
+
+        <thead>
+            <tr>
+
+                <th>
+                    @Html.DisplayNameFor(model => model.Fecha)
+                </th>
+
+                <th>
+                    @Html.DisplayNameFor(model => model.Estado)
+                </th>
+
+                <th>
+                    Estudiante
+                </th>
+
+                <th>
+                    Curso
+                </th>
+
+                <th>
+                    Acciones
+                </th>
+
+            </tr>
+        </thead>
+
+        <tbody>
+
+            @foreach (var item in Model)
+            {
+                <tr>
+
+                    <td>
+                        @Html.DisplayFor(model => item.Fecha)
+                    </td>
+
+                    <td>
+                        @Html.DisplayFor(model => item.Estado)
+                    </td>
+
+                    <td>
+                        @Html.DisplayFor(modelItem => item.Estudiante.Nombre)
+                    </td>
+
+                    <td>
+                        @Html.DisplayFor(modelItem => item.Curso.NombreCurso)
+                    </td>
+
+                    <td class="acciones">
+
+                        <a asp-action="Edit"
+                           asp-route-id="@item.IdMatricula"
+                           class="btn-action btn-edit">
+                            Editar
+                        </a>
+
+                        <a asp-action="Details"
+                           asp-route-id="@item.IdMatricula"
+                           class="btn-action btn-details">
+                            Detalles
+                        </a>
+
+                        <a asp-action="Delete"
+                           asp-route-id="@item.IdMatricula"
+                           class="btn-action btn-delete">
+                            Eliminar
+                        </a>
+
+                    </td>
+
+                </tr>
+            }
+
+        </tbody>
+
+    </table>
+
+</div>

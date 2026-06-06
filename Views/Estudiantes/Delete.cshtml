@@ -1,0 +1,76 @@
+@model SistemaMatriculas.Models.Estudiante
+
+@{
+    ViewData["Title"] = "Eliminar Estudiante";
+}
+
+<div class="delete-container">
+
+    <div class="delete-header">
+        <h1>Eliminar Estudiante</h1>
+        <p>Confirme si desea eliminar este estudiante del sistema.</p>
+    </div>
+
+    <hr />
+
+    <div class="delete-card">
+
+        <div class="delete-item">
+            <span class="delete-label">
+                @Html.DisplayNameFor(model => model.Nombre)
+            </span>
+
+            <span class="delete-value">
+                @Html.DisplayFor(model => model.Nombre)
+            </span>
+        </div>
+
+        <div class="delete-item">
+            <span class="delete-label">
+                @Html.DisplayNameFor(model => model.Apellido)
+            </span>
+
+            <span class="delete-value">
+                @Html.DisplayFor(model => model.Apellido)
+            </span>
+        </div>
+
+        <div class="delete-item">
+            <span class="delete-label">
+                @Html.DisplayNameFor(model => model.Correo)
+            </span>
+
+            <span class="delete-value">
+                @Html.DisplayFor(model => model.Correo)
+            </span>
+        </div>
+
+        <div class="delete-item">
+            <span class="delete-label">
+                @Html.DisplayNameFor(model => model.Telefono)
+            </span>
+
+            <span class="delete-value">
+                @Html.DisplayFor(model => model.Telefono)
+            </span>
+        </div>
+
+    </div>
+
+    <form asp-action="Delete" class="mt-4">
+
+        <input type="hidden" asp-for="IdEstudiante" />
+
+        <div class="d-flex gap-2">
+
+            <input type="submit" value="Eliminar" class="btn btn-danger" />
+
+            <a asp-action="Index" class="btn btn-secondary">
+                Volver
+            </a>
+
+        </div>
+
+    </form>
+
+</div>

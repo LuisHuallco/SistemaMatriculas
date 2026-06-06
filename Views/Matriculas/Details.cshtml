@@ -1,0 +1,83 @@
+@model SistemaMatriculas.Models.Matricula
+
+@{
+    ViewData["Title"] = "Detalles de Matrícula";
+}
+
+<div class="details-container">
+
+    <div class="details-header">
+        <h1>Detalles de Matrícula</h1>
+        <p>Información completa de la matrícula registrada.</p>
+    </div>
+
+    <hr />
+
+    <div class="details-card">
+
+        <div class="details-item">
+
+            <span class="details-label">
+                @Html.DisplayNameFor(model => model.Fecha)
+            </span>
+
+            <span class="details-value">
+                @Html.DisplayFor(model => model.Fecha)
+            </span>
+
+        </div>
+
+        <div class="details-item">
+
+            <span class="details-label">
+                @Html.DisplayNameFor(model => model.Estado)
+            </span>
+
+            <span class="details-value">
+                @Html.DisplayFor(model => model.Estado)
+            </span>
+
+        </div>
+
+        <div class="details-item">
+
+            <span class="details-label">
+                Estudiante
+            </span>
+
+            <span class="details-value">
+                @Html.DisplayFor(model => model.Estudiante.Nombre)
+            </span>
+
+        </div>
+
+        <div class="details-item">
+
+            <span class="details-label">
+                Curso
+            </span>
+
+            <span class="details-value">
+                @Html.DisplayFor(model => model.Curso.NombreCurso)
+            </span>
+
+        </div>
+
+    </div>
+
+    <div class="mt-4 d-flex gap-2">
+
+        <a asp-action="Edit"
+           asp-route-id="@Model?.IdMatricula"
+           class="btn btn-primary">
+            Editar
+        </a>
+
+        <a asp-action="Index"
+           class="btn btn-secondary">
+            Volver
+        </a>
+
+    </div>
+
+</div>

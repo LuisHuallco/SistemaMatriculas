@@ -1,0 +1,73 @@
+@model SistemaMatriculas.Models.Curso
+
+@{
+    ViewData["Title"] = "Crear Curso";
+}
+
+<div class="form-container">
+
+    <div class="form-header">
+        <h1>Nuevo Curso</h1>
+        <p>Complete la información del curso.</p>
+    </div>
+
+    <hr />
+
+    <div class="row">
+        <div class="col-md-6">
+
+            <form asp-action="Create">
+
+                <div asp-validation-summary="ModelOnly" class="text-danger"></div>
+
+                <div class="form-group mb-3">
+                    <label asp-for="NombreCurso" class="control-label"></label>
+                    <input asp-for="NombreCurso"
+                           class="form-control"
+                           placeholder="Ingrese el nombre del curso" />
+                    <span asp-validation-for="NombreCurso" class="text-danger"></span>
+                </div>
+
+                <div class="form-group mb-3">
+                    <label asp-for="Descripcion" class="control-label"></label>
+                    <input asp-for="Descripcion"
+                           class="form-control"
+                           placeholder="Ingrese una descripción" />
+                    <span asp-validation-for="Descripcion" class="text-danger"></span>
+                </div>
+
+                <div class="form-group mb-3">
+                    <label asp-for="Horario" class="control-label"></label>
+                    <input asp-for="Horario"
+                           class="form-control"
+                           placeholder="Ejemplo: 08:00 AM" />
+                    <span asp-validation-for="Horario" class="text-danger"></span>
+                </div>
+
+                <div class="form-group mb-4">
+                    <label asp-for="Aula" class="control-label"></label>
+                    <input asp-for="Aula"
+                           class="form-control"
+                           placeholder="Ingrese el aula" />
+                    <span asp-validation-for="Aula" class="text-danger"></span>
+                </div>
+
+                <div class="d-flex gap-2">
+
+                    <input type="submit"
+                           value="Guardar Curso"
+                           class="btn btn-primary" />
+
+                    <a asp-action="Index"
+                       class="btn btn-secondary">
+                        Volver
+                    </a>
+
+                </div>
+
+            </form>
+
+        </div>
+    </div>
+
+</div>

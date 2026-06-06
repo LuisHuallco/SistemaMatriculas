@@ -1,0 +1,79 @@
+@model SistemaMatriculas.Models.Matricula
+
+@{
+    ViewData["Title"] = "Crear Matrícula";
+}
+
+<div class="form-container">
+
+    <div class="form-header">
+        <h1>Nueva Matrícula</h1>
+        <p>Complete la información de la matrícula.</p>
+    </div>
+
+    <hr />
+
+    <div class="row">
+        <div class="col-md-6">
+
+            <form asp-action="Create">
+
+                <div asp-validation-summary="ModelOnly" class="text-danger"></div>
+
+                <div class="form-group mb-3">
+
+                    <label asp-for="Estado" class="control-label"></label>
+
+                    <input asp-for="Estado"
+                           class="form-control"
+                           placeholder="Ingrese el estado" />
+
+                    <span asp-validation-for="Estado" class="text-danger"></span>
+
+                </div>
+
+                <div class="form-group mb-3">
+
+                    <label asp-for="IdEstudiante" class="control-label"></label>
+
+                    <select asp-for="IdEstudiante"
+                            class="form-control"
+                            asp-items="ViewBag.IdEstudiante">
+                    </select>
+
+                    <span asp-validation-for="IdEstudiante" class="text-danger"></span>
+
+                </div>
+
+                <div class="form-group mb-4">
+
+                    <label asp-for="IdCurso" class="control-label"></label>
+
+                    <select asp-for="IdCurso"
+                            class="form-control"
+                            asp-items="ViewBag.IdCurso">
+                    </select>
+
+                    <span asp-validation-for="IdCurso" class="text-danger"></span>
+
+                </div>
+
+                <div class="d-flex gap-2">
+
+                    <input type="submit"
+                           value="Guardar Matrícula"
+                           class="btn btn-primary" />
+
+                    <a asp-action="Index"
+                       class="btn btn-secondary">
+                        Volver
+                    </a>
+
+                </div>
+
+            </form>
+
+        </div>
+    </div>
+
+</div>

@@ -1,0 +1,320 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Usuario\\Desktop\\APLICACIONES WEB\\CODESVS2026\\SistemaMatriculas\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{46698B28-BE20-D51E-1C2A-9EB778E7A14C}|SistemaMatriculas.csproj|c:\\users\\usuario\\desktop\\aplicaciones web\\codesvs2026\\sistemamatriculas\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{46698B28-BE20-D51E-1C2A-9EB778E7A14C}|SistemaMatriculas.csproj|solutionrelative:views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{46698B28-BE20-D51E-1C2A-9EB778E7A14C}|SistemaMatriculas.csproj|c:\\users\\usuario\\desktop\\aplicaciones web\\codesvs2026\\sistemamatriculas\\views\\matriculas\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{46698B28-BE20-D51E-1C2A-9EB778E7A14C}|SistemaMatriculas.csproj|solutionrelative:views\\matriculas\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{46698B28-BE20-D51E-1C2A-9EB778E7A14C}|SistemaMatriculas.csproj|c:\\users\\usuario\\desktop\\aplicaciones web\\codesvs2026\\sistemamatriculas\\wwwroot\\css\\site.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{46698B28-BE20-D51E-1C2A-9EB778E7A14C}|SistemaMatriculas.csproj|solutionrelative:wwwroot\\css\\site.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{46698B28-BE20-D51E-1C2A-9EB778E7A14C}|SistemaMatriculas.csproj|c:\\users\\usuario\\desktop\\aplicaciones web\\codesvs2026\\sistemamatriculas\\views\\matriculas\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{46698B28-BE20-D51E-1C2A-9EB778E7A14C}|SistemaMatriculas.csproj|solutionrelative:views\\matriculas\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{46698B28-BE20-D51E-1C2A-9EB778E7A14C}|SistemaMatriculas.csproj|c:\\users\\usuario\\desktop\\aplicaciones web\\codesvs2026\\sistemamatriculas\\views\\matriculas\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{46698B28-BE20-D51E-1C2A-9EB778E7A14C}|SistemaMatriculas.csproj|solutionrelative:views\\matriculas\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{46698B28-BE20-D51E-1C2A-9EB778E7A14C}|SistemaMatriculas.csproj|c:\\users\\usuario\\desktop\\aplicaciones web\\codesvs2026\\sistemamatriculas\\views\\matriculas\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{46698B28-BE20-D51E-1C2A-9EB778E7A14C}|SistemaMatriculas.csproj|solutionrelative:views\\matriculas\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{46698B28-BE20-D51E-1C2A-9EB778E7A14C}|SistemaMatriculas.csproj|c:\\users\\usuario\\desktop\\aplicaciones web\\codesvs2026\\sistemamatriculas\\views\\matriculas\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{46698B28-BE20-D51E-1C2A-9EB778E7A14C}|SistemaMatriculas.csproj|solutionrelative:views\\matriculas\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{46698B28-BE20-D51E-1C2A-9EB778E7A14C}|SistemaMatriculas.csproj|c:\\users\\usuario\\desktop\\aplicaciones web\\codesvs2026\\sistemamatriculas\\views\\cursos\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{46698B28-BE20-D51E-1C2A-9EB778E7A14C}|SistemaMatriculas.csproj|solutionrelative:views\\cursos\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{46698B28-BE20-D51E-1C2A-9EB778E7A14C}|SistemaMatriculas.csproj|c:\\users\\usuario\\desktop\\aplicaciones web\\codesvs2026\\sistemamatriculas\\views\\cursos\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{46698B28-BE20-D51E-1C2A-9EB778E7A14C}|SistemaMatriculas.csproj|solutionrelative:views\\cursos\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{46698B28-BE20-D51E-1C2A-9EB778E7A14C}|SistemaMatriculas.csproj|c:\\users\\usuario\\desktop\\aplicaciones web\\codesvs2026\\sistemamatriculas\\views\\cursos\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{46698B28-BE20-D51E-1C2A-9EB778E7A14C}|SistemaMatriculas.csproj|solutionrelative:views\\cursos\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{46698B28-BE20-D51E-1C2A-9EB778E7A14C}|SistemaMatriculas.csproj|c:\\users\\usuario\\desktop\\aplicaciones web\\codesvs2026\\sistemamatriculas\\views\\cursos\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{46698B28-BE20-D51E-1C2A-9EB778E7A14C}|SistemaMatriculas.csproj|solutionrelative:views\\cursos\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{46698B28-BE20-D51E-1C2A-9EB778E7A14C}|SistemaMatriculas.csproj|c:\\users\\usuario\\desktop\\aplicaciones web\\codesvs2026\\sistemamatriculas\\views\\cursos\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{46698B28-BE20-D51E-1C2A-9EB778E7A14C}|SistemaMatriculas.csproj|solutionrelative:views\\cursos\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{46698B28-BE20-D51E-1C2A-9EB778E7A14C}|SistemaMatriculas.csproj|c:\\users\\usuario\\desktop\\aplicaciones web\\codesvs2026\\sistemamatriculas\\views\\estudiantes\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{46698B28-BE20-D51E-1C2A-9EB778E7A14C}|SistemaMatriculas.csproj|solutionrelative:views\\estudiantes\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{46698B28-BE20-D51E-1C2A-9EB778E7A14C}|SistemaMatriculas.csproj|c:\\users\\usuario\\desktop\\aplicaciones web\\codesvs2026\\sistemamatriculas\\views\\estudiantes\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{46698B28-BE20-D51E-1C2A-9EB778E7A14C}|SistemaMatriculas.csproj|solutionrelative:views\\estudiantes\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{46698B28-BE20-D51E-1C2A-9EB778E7A14C}|SistemaMatriculas.csproj|c:\\users\\usuario\\desktop\\aplicaciones web\\codesvs2026\\sistemamatriculas\\views\\estudiantes\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{46698B28-BE20-D51E-1C2A-9EB778E7A14C}|SistemaMatriculas.csproj|solutionrelative:views\\estudiantes\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{46698B28-BE20-D51E-1C2A-9EB778E7A14C}|SistemaMatriculas.csproj|c:\\users\\usuario\\desktop\\aplicaciones web\\codesvs2026\\sistemamatriculas\\views\\estudiantes\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{46698B28-BE20-D51E-1C2A-9EB778E7A14C}|SistemaMatriculas.csproj|solutionrelative:views\\estudiantes\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{46698B28-BE20-D51E-1C2A-9EB778E7A14C}|SistemaMatriculas.csproj|c:\\users\\usuario\\desktop\\aplicaciones web\\codesvs2026\\sistemamatriculas\\views\\estudiantes\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{46698B28-BE20-D51E-1C2A-9EB778E7A14C}|SistemaMatriculas.csproj|solutionrelative:views\\estudiantes\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\Usuario\\Desktop\\APLICACIONES WEB\\CODESVS2026\\SistemaMatriculas\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\Usuario\\Desktop\\APLICACIONES WEB\\CODESVS2026\\SistemaMatriculas\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAAABYAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-06-06T17:42:16.746Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "site.css",
+              "DocumentMoniker": "C:\\Users\\Usuario\\Desktop\\APLICACIONES WEB\\CODESVS2026\\SistemaMatriculas\\wwwroot\\css\\site.css",
+              "RelativeDocumentMoniker": "wwwroot\\css\\site.css",
+              "ToolTip": "C:\\Users\\Usuario\\Desktop\\APLICACIONES WEB\\CODESVS2026\\SistemaMatriculas\\wwwroot\\css\\site.css",
+              "RelativeToolTip": "wwwroot\\css\\site.css",
+              "ViewState": "AgIAADUBAAAAAAAAAAAowEwBAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2026-06-06T17:02:27.329Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Delete.cshtml",
+              "DocumentMoniker": "C:\\Users\\Usuario\\Desktop\\APLICACIONES WEB\\CODESVS2026\\SistemaMatriculas\\Views\\Matriculas\\Delete.cshtml",
+              "RelativeDocumentMoniker": "Views\\Matriculas\\Delete.cshtml",
+              "ToolTip": "C:\\Users\\Usuario\\Desktop\\APLICACIONES WEB\\CODESVS2026\\SistemaMatriculas\\Views\\Matriculas\\Delete.cshtml",
+              "RelativeToolTip": "Views\\Matriculas\\Delete.cshtml",
+              "ViewState": "AgIAAEEAAAAAAAAAAAAIwFYAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-06-06T17:01:16.973Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "C:\\Users\\Usuario\\Desktop\\APLICACIONES WEB\\CODESVS2026\\SistemaMatriculas\\Views\\Matriculas\\Details.cshtml",
+              "RelativeDocumentMoniker": "Views\\Matriculas\\Details.cshtml",
+              "ToolTip": "C:\\Users\\Usuario\\Desktop\\APLICACIONES WEB\\CODESVS2026\\SistemaMatriculas\\Views\\Matriculas\\Details.cshtml",
+              "RelativeToolTip": "Views\\Matriculas\\Details.cshtml",
+              "ViewState": "AgIAADYAAAAAAAAAAAAqwFIAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-06-06T17:00:51.298Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "C:\\Users\\Usuario\\Desktop\\APLICACIONES WEB\\CODESVS2026\\SistemaMatriculas\\Views\\Matriculas\\Edit.cshtml",
+              "RelativeDocumentMoniker": "Views\\Matriculas\\Edit.cshtml",
+              "ToolTip": "C:\\Users\\Usuario\\Desktop\\APLICACIONES WEB\\CODESVS2026\\SistemaMatriculas\\Views\\Matriculas\\Edit.cshtml",
+              "RelativeToolTip": "Views\\Matriculas\\Edit.cshtml",
+              "ViewState": "AgIAACsAAAAAAAAAAAAIwGEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-06-06T16:59:20.04Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\Usuario\\Desktop\\APLICACIONES WEB\\CODESVS2026\\SistemaMatriculas\\Views\\Matriculas\\Create.cshtml",
+              "RelativeDocumentMoniker": "Views\\Matriculas\\Create.cshtml",
+              "ToolTip": "C:\\Users\\Usuario\\Desktop\\APLICACIONES WEB\\CODESVS2026\\SistemaMatriculas\\Views\\Matriculas\\Create.cshtml",
+              "RelativeToolTip": "Views\\Matriculas\\Create.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAE4AAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-06-06T16:58:11.022Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\Usuario\\Desktop\\APLICACIONES WEB\\CODESVS2026\\SistemaMatriculas\\Views\\Matriculas\\Index.cshtml",
+              "RelativeDocumentMoniker": "Views\\Matriculas\\Index.cshtml",
+              "ToolTip": "C:\\Users\\Usuario\\Desktop\\APLICACIONES WEB\\CODESVS2026\\SistemaMatriculas\\Views\\Matriculas\\Index.cshtml",
+              "RelativeToolTip": "Views\\Matriculas\\Index.cshtml",
+              "ViewState": "AgIAAEkAAAAAAAAAAAAAwGYAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-06-06T16:57:05.109Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Delete.cshtml",
+              "DocumentMoniker": "C:\\Users\\Usuario\\Desktop\\APLICACIONES WEB\\CODESVS2026\\SistemaMatriculas\\Views\\Cursos\\Delete.cshtml",
+              "RelativeDocumentMoniker": "Views\\Cursos\\Delete.cshtml",
+              "ToolTip": "C:\\Users\\Usuario\\Desktop\\APLICACIONES WEB\\CODESVS2026\\SistemaMatriculas\\Views\\Cursos\\Delete.cshtml",
+              "RelativeToolTip": "Views\\Cursos\\Delete.cshtml",
+              "ViewState": "AgIAADcAAAAAAAAAAAAmwE4AAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-06-06T16:54:56.401Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "C:\\Users\\Usuario\\Desktop\\APLICACIONES WEB\\CODESVS2026\\SistemaMatriculas\\Views\\Cursos\\Details.cshtml",
+              "RelativeDocumentMoniker": "Views\\Cursos\\Details.cshtml",
+              "ToolTip": "C:\\Users\\Usuario\\Desktop\\APLICACIONES WEB\\CODESVS2026\\SistemaMatriculas\\Views\\Cursos\\Details.cshtml",
+              "RelativeToolTip": "Views\\Cursos\\Details.cshtml",
+              "ViewState": "AgIAAD8AAAAAAAAAAAAmwEoAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-06-06T16:54:22.475Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "C:\\Users\\Usuario\\Desktop\\APLICACIONES WEB\\CODESVS2026\\SistemaMatriculas\\Views\\Cursos\\Edit.cshtml",
+              "RelativeDocumentMoniker": "Views\\Cursos\\Edit.cshtml",
+              "ToolTip": "C:\\Users\\Usuario\\Desktop\\APLICACIONES WEB\\CODESVS2026\\SistemaMatriculas\\Views\\Cursos\\Edit.cshtml",
+              "RelativeToolTip": "Views\\Cursos\\Edit.cshtml",
+              "ViewState": "AgIAADkAAAAAAAAAAAAmwFAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-06-06T16:53:24.541Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\Usuario\\Desktop\\APLICACIONES WEB\\CODESVS2026\\SistemaMatriculas\\Views\\Cursos\\Create.cshtml",
+              "RelativeDocumentMoniker": "Views\\Cursos\\Create.cshtml",
+              "ToolTip": "C:\\Users\\Usuario\\Desktop\\APLICACIONES WEB\\CODESVS2026\\SistemaMatriculas\\Views\\Cursos\\Create.cshtml",
+              "RelativeToolTip": "Views\\Cursos\\Create.cshtml",
+              "ViewState": "AgIAADAAAAAAAAAAAADwv0YAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-06-06T16:52:54.387Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\Usuario\\Desktop\\APLICACIONES WEB\\CODESVS2026\\SistemaMatriculas\\Views\\Cursos\\Index.cshtml",
+              "RelativeDocumentMoniker": "Views\\Cursos\\Index.cshtml",
+              "ToolTip": "C:\\Users\\Usuario\\Desktop\\APLICACIONES WEB\\CODESVS2026\\SistemaMatriculas\\Views\\Cursos\\Index.cshtml",
+              "RelativeToolTip": "Views\\Cursos\\Index.cshtml",
+              "ViewState": "AgIAAEwAAAAAAAAAAADwv2EAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-06-06T16:52:10.99Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Delete.cshtml",
+              "DocumentMoniker": "C:\\Users\\Usuario\\Desktop\\APLICACIONES WEB\\CODESVS2026\\SistemaMatriculas\\Views\\Estudiantes\\Delete.cshtml",
+              "RelativeDocumentMoniker": "Views\\Estudiantes\\Delete.cshtml",
+              "ToolTip": "C:\\Users\\Usuario\\Desktop\\APLICACIONES WEB\\CODESVS2026\\SistemaMatriculas\\Views\\Estudiantes\\Delete.cshtml",
+              "RelativeToolTip": "Views\\Estudiantes\\Delete.cshtml",
+              "ViewState": "AgIAADMAAAAAAAAAAADwv0sAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-06-06T16:40:08.899Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "C:\\Users\\Usuario\\Desktop\\APLICACIONES WEB\\CODESVS2026\\SistemaMatriculas\\Views\\Estudiantes\\Details.cshtml",
+              "RelativeDocumentMoniker": "Views\\Estudiantes\\Details.cshtml",
+              "ToolTip": "C:\\Users\\Usuario\\Desktop\\APLICACIONES WEB\\CODESVS2026\\SistemaMatriculas\\Views\\Estudiantes\\Details.cshtml",
+              "RelativeToolTip": "Views\\Estudiantes\\Details.cshtml",
+              "ViewState": "AgIAAD0AAAAAAAAAAAAkwEcAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-06-06T16:39:04.806Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "C:\\Users\\Usuario\\Desktop\\APLICACIONES WEB\\CODESVS2026\\SistemaMatriculas\\Views\\Estudiantes\\Edit.cshtml",
+              "RelativeDocumentMoniker": "Views\\Estudiantes\\Edit.cshtml",
+              "ToolTip": "C:\\Users\\Usuario\\Desktop\\APLICACIONES WEB\\CODESVS2026\\SistemaMatriculas\\Views\\Estudiantes\\Edit.cshtml",
+              "RelativeToolTip": "Views\\Estudiantes\\Edit.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-06-06T16:38:10.759Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\Usuario\\Desktop\\APLICACIONES WEB\\CODESVS2026\\SistemaMatriculas\\Views\\Estudiantes\\Create.cshtml",
+              "RelativeDocumentMoniker": "Views\\Estudiantes\\Create.cshtml",
+              "ToolTip": "C:\\Users\\Usuario\\Desktop\\APLICACIONES WEB\\CODESVS2026\\SistemaMatriculas\\Views\\Estudiantes\\Create.cshtml",
+              "RelativeToolTip": "Views\\Estudiantes\\Create.cshtml",
+              "ViewState": "AgIAADEAAAAAAAAAAAAkwDsAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-06-06T16:37:19.305Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\Usuario\\Desktop\\APLICACIONES WEB\\CODESVS2026\\SistemaMatriculas\\Views\\Estudiantes\\Index.cshtml",
+              "RelativeDocumentMoniker": "Views\\Estudiantes\\Index.cshtml",
+              "ToolTip": "C:\\Users\\Usuario\\Desktop\\APLICACIONES WEB\\CODESVS2026\\SistemaMatriculas\\Views\\Estudiantes\\Index.cshtml",
+              "RelativeToolTip": "Views\\Estudiantes\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADYAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-06-06T16:35:42.461Z"
+            }
+          ]
+        },
+        {
+          "DockedWidth": 1473,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{0ad07096-bba9-4900-a651-0598d26f6d24}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

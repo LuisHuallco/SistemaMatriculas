@@ -1,0 +1,87 @@
+@model SistemaMatriculas.Models.Matricula
+
+@{
+    ViewData["Title"] = "Eliminar Matrícula";
+}
+
+<div class="delete-container">
+
+    <div class="delete-header">
+        <h1>Eliminar Matrícula</h1>
+        <p>Confirme si desea eliminar esta matrícula del sistema.</p>
+    </div>
+
+    <hr />
+
+    <div class="delete-card">
+
+        <div class="delete-item">
+
+            <span class="delete-label">
+                @Html.DisplayNameFor(model => model.Fecha)
+            </span>
+
+            <span class="delete-value">
+                @Html.DisplayFor(model => model.Fecha)
+            </span>
+
+        </div>
+
+        <div class="delete-item">
+
+            <span class="delete-label">
+                @Html.DisplayNameFor(model => model.Estado)
+            </span>
+
+            <span class="delete-value">
+                @Html.DisplayFor(model => model.Estado)
+            </span>
+
+        </div>
+
+        <div class="delete-item">
+
+            <span class="delete-label">
+                Estudiante
+            </span>
+
+            <span class="delete-value">
+                @Html.DisplayFor(model => model.Estudiante.Nombre)
+            </span>
+
+        </div>
+
+        <div class="delete-item">
+
+            <span class="delete-label">
+                Curso
+            </span>
+
+            <span class="delete-value">
+                @Html.DisplayFor(model => model.Curso.NombreCurso)
+            </span>
+
+        </div>
+
+    </div>
+
+    <form asp-action="Delete" class="mt-4">
+
+        <input type="hidden" asp-for="IdMatricula" />
+
+        <div class="d-flex gap-2">
+
+            <input type="submit"
+                   value="Eliminar"
+                   class="btn btn-danger" />
+
+            <a asp-action="Index"
+               class="btn btn-secondary">
+                Volver
+            </a>
+
+        </div>
+
+    </form>
+
+</div>

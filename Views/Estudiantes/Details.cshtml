@@ -1,0 +1,72 @@
+@model SistemaMatriculas.Models.Estudiante
+
+@{
+    ViewData["Title"] = "Detalles del Estudiante";
+}
+
+<div class="details-container">
+
+    <div class="details-header">
+        <h1>Detalles del Estudiante</h1>
+        <p>Información completa del estudiante registrado.</p>
+    </div>
+
+    <hr />
+
+    <div class="details-card">
+
+        <div class="details-item">
+            <span class="details-label">
+                @Html.DisplayNameFor(model => model.Nombre)
+            </span>
+
+            <span class="details-value">
+                @Html.DisplayFor(model => model.Nombre)
+            </span>
+        </div>
+
+        <div class="details-item">
+            <span class="details-label">
+                @Html.DisplayNameFor(model => model.Apellido)
+            </span>
+
+            <span class="details-value">
+                @Html.DisplayFor(model => model.Apellido)
+            </span>
+        </div>
+
+        <div class="details-item">
+            <span class="details-label">
+                @Html.DisplayNameFor(model => model.Correo)
+            </span>
+
+            <span class="details-value">
+                @Html.DisplayFor(model => model.Correo)
+            </span>
+        </div>
+
+        <div class="details-item">
+            <span class="details-label">
+                @Html.DisplayNameFor(model => model.Telefono)
+            </span>
+
+            <span class="details-value">
+                @Html.DisplayFor(model => model.Telefono)
+            </span>
+        </div>
+
+    </div>
+
+    <div class="mt-4 d-flex gap-2">
+
+        <a asp-action="Edit" asp-route-id="@Model?.IdEstudiante" class="btn btn-primary">
+            Editar
+        </a>
+
+        <a asp-action="Index" class="btn btn-secondary">
+            Volver
+        </a>
+
+    </div>
+
+</div>
